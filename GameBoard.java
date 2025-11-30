@@ -25,7 +25,7 @@ public class GameBoard extends JPanel implements Runnable {
     private static final int POWERUP_SIZE = 30; 
 
     //for growth powerup
-    private static final long PADDLE_GROW_DURATION = 5000; 
+    private static final long PADDLE_GROW_DURATION = 10000; 
     private long leftPaddleGrowEnd = 0;
     private long rightPaddleGrowEnd = 0;
     private final int PADDLE_GROW_HEIGHT = 150;
